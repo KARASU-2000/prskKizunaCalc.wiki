@@ -1,1 +1,1 @@
-Welcome to the prskKizunaCalc wiki!
+## [[開発ルール]]
